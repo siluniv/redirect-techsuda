@@ -1,0 +1,5 @@
+# netlify.toml (권장)
+[[redirects]]
+  from = "/*"
+  to = "https://www.techsuda.com/:splat"
+  status = 301
